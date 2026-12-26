@@ -87,14 +87,14 @@ cid40940
       <point x="751" y="399"/>
     </contour>
     <contour>
-      <point x="139" y="851" type="curve"/>
-      <point x="58" y="745" type="line"/>
-      <point x="115" y="718"/>
-      <point x="187" y="674"/>
-      <point x="220" y="641" type="curve"/>
-      <point x="307" y="757" type="line"/>
-      <point x="270" y="790"/>
-      <point x="195" y="828"/>
+      <point x="134" y="851" type="curve"/>
+      <point x="53" y="745" type="line"/>
+      <point x="110" y="718"/>
+      <point x="182" y="674"/>
+      <point x="215" y="641" type="curve"/>
+      <point x="302" y="757" type="line"/>
+      <point x="265" y="790"/>
+      <point x="190" y="828"/>
     </contour>
     <contour>
       <point x="102" y="581" type="curve"/>
@@ -107,14 +107,20 @@ cid40940
       <point x="158" y="560"/>
     </contour>
     <contour>
-      <point x="34" y="-6" type="curve"/>
+      <point x="34" y="-4" type="curve"/>
       <point x="166" y="-85" type="line"/>
-      <point x="211" y="17"/>
-      <point x="255" y="129"/>
-      <point x="293" y="238" type="curve"/>
-      <point x="176" y="318" type="line"/>
-      <point x="132" y="198"/>
-      <point x="75" y="73"/>
+      <point x="212" y="16"/>
+      <point x="257" y="127"/>
+      <point x="296" y="235" type="curve"/>
+      <point x="179" y="317" type="line"/>
+      <point x="134" y="198"/>
+      <point x="76" y="74"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-20 14:34:59 +0000</string>
+    </dict>
+  </lib>
 </glyph>

@@ -1,5 +1,5 @@
 {
-.appVersion = "3436";
+.appVersion = "3532";
 .formatVersion = 3;
 axes = (
 {
@@ -53,7 +53,7 @@ value = (
 );
 }
 );
-date = "2026-08-25 16:47:44 +0000";
+date = "2026-12-20 07:50:58 +0000";
 familyName = "WIPSHDC-V1-Revival-Sans";
 fontMaster = (
 {
@@ -331,5 +331,5 @@ disablesNiceNames = 1;
 };
 unitsPerEm = 1000;
 versionMajor = 0;
-versionMinor = 4;
+versionMinor = 5;
 }

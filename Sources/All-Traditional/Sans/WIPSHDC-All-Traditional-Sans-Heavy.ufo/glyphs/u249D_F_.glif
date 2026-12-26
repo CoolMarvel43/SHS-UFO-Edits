@@ -25,16 +25,16 @@ cid60576
       <point x="599" y="729" type="line"/>
     </contour>
     <contour>
-      <point x="775" y="509" type="line"/>
-      <point x="562" y="509" type="line"/>
-      <point x="562" y="546" type="line"/>
-      <point x="775" y="546" type="line"/>
+      <point x="770" y="509" type="line"/>
+      <point x="567" y="509" type="line"/>
+      <point x="567" y="546" type="line"/>
+      <point x="770" y="546" type="line"/>
     </contour>
     <contour>
-      <point x="911" y="414" type="line"/>
-      <point x="911" y="640" type="line"/>
-      <point x="434" y="640" type="line"/>
-      <point x="434" y="414" type="line"/>
+      <point x="906" y="414" type="line"/>
+      <point x="906" y="640" type="line"/>
+      <point x="439" y="640" type="line"/>
+      <point x="439" y="414" type="line"/>
     </contour>
     <contour>
       <point x="740" y="32" type="curve" smooth="yes"/>

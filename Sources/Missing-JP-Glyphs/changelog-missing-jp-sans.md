@@ -1,5 +1,37 @@
 # Changelog for Missing JP Sans
 
+## 2026-12-27 *(v0.011)*
+*This update includes partial support for the 艹 radical within the [Educational 1 list in the Glyphs app](https://github.com/3type/glyphs-han), plus some adjustments to existing glyphs.*
+
+### Glyphs added
+
+| Glyph name | Character | Notes                                                                                                                                |
+| ---------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| uni6253    | 打         |                                                                                                                                      |
+| uni625B    | 扛         |                                                                                                                                      |
+| uni6D31    | 洱         | Partially based on 佴 uni4F74-CN glyph                                                                                                |
+| uni827E    | 艾         | Bottom 乂 component is based on uni827E-TW which has some elements of the unreleased JP glyph                                         |
+| uni82E6    | 苦         |                                                                                                                                      |
+| uni82F1    | 英         | Glyph loosely based on uni82F1-TW which has some elements of the unreleased JP glyph                                                 |
+| uni8302    | 茂         | Bottom 戊 component is based on uni8302-TW which has some elements of the unreleased JP glyph                                         |
+| uni8303    | 范         | Bottom 氾 component is based on uni8303-TW which has some elements of the unreleased JP glyph                                         |
+| uni8377    | 荷         | Bottom 何 component is based on uni8377-TW which has some elements of the unreleased JP glyph                                         |
+| uni8389    | 莉         | Bottom 利 component is based on uni8389-TW which has some elements of the unreleased JP glyph, however, the JP-style component is moved to match the CN glyph position |
+| uni83AB    | 莫         |                                                                                                                                      |
+
+### Glyphs modified
+| Glyph name | Character | Notes                                                                                                                                                  |
+| ---------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| uni4E0D    | 不         | Reverted ExtraLight to original CN glyph as the unreleased JP glyph is likely identical, but adjusted the position of the last 丶 drop stroke in Heavy. |
+| uni4F53    | 体         | Redesigned left 亻 radical to JP-style                                                                                                                  |
+| uni4F8D    | 侍         | Redesigned left 亻 radical to JP-style                                                                                                                  |
+| uni4F91    | 侑         | Redesigned left 亻 radical to JP-style                                                                                                                  |
+| uni671F    | 期         | Further minor adjustments to separate the two components |
+| uni6D12    | 洒         | Adjusted the balance of the 氵 radical while keeping JP design                                                                                          |
+| uni8349    | 草         | The bottom 早 component from the uni8349-TW glyph is now being used as it looks a lot closer to the original unreleased JP glyph                        |
+| uni8DEB    | 跫         | Used the TW glyph as the base for the bottom 足 component as it looks closer to the original unreleased uni8DEB-JP glyph                                |
+| uni9152    | 酒         | Adjusted the balance of the 氵 radical while keeping JP design                                                                                          |
+
 ## 2026-09-12 *(v0.010)*
 *This update includes characters that belong to the 肉月 radical, and also covers miscellaneous Simplified-only characters; all those are in the [Educational 1 list in the Glyphs app](https://github.com/3type/glyphs-han). In addition, there are some adjustments to existing glyphs, especially characters with the 亻 radical to replace the CN radical design with JP design, and design and proportional adjustments to the other characters while keeping the JP shapes.*
 

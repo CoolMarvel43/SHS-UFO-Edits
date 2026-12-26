@@ -83,29 +83,23 @@ cid10209
       <point x="499" y="385"/>
     </contour>
     <contour>
-      <point x="275" y="823" type="curve"/>
-      <point x="246" y="830" type="line"/>
-      <point x="203" y="673"/>
-      <point x="133" y="521"/>
-      <point x="48" y="421" type="curve"/>
-      <point x="55" y="415"/>
-      <point x="66" y="403"/>
-      <point x="70" y="397" type="curve"/>
-      <point x="155" y="505"/>
-      <point x="228" y="660"/>
+      <point x="284" y="816" type="curve"/>
+      <point x="256" y="822" type="line"/>
+      <point x="203" y="661"/>
+      <point x="118" y="501"/>
+      <point x="24" y="396" type="curve"/>
+      <point x="31" y="390"/>
+      <point x="41" y="378"/>
+      <point x="46" y="373" type="curve"/>
+      <point x="141" y="485"/>
+      <point x="228" y="646"/>
     </contour>
     <contour>
-      <point x="201" y="635" type="line"/>
-      <point x="172" y="606" type="line"/>
-      <point x="172" y="-67" type="line"/>
-      <point x="201" y="-67" type="line"/>
-      <point x="201" y="634" type="line"/>
+      <point x="202" y="634" type="line"/>
+      <point x="174" y="606" type="line"/>
+      <point x="174" y="-71" type="line"/>
+      <point x="203" y="-71" type="line"/>
+      <point x="203" y="632" type="line"/>
     </contour>
   </outline>
-  <lib>
-    <dict>
-      <key>public.markColor</key>
-      <string>0.98,0.36,0.67,1</string>
-    </dict>
-  </lib>
 </glyph>

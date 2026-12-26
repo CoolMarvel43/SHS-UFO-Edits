@@ -7,36 +7,6 @@ cid34063
 </note>
   <outline>
     <contour>
-      <point x="952" y="41" type="line"/>
-      <point x="952" y="171" type="line"/>
-      <point x="51" y="171" type="line"/>
-      <point x="51" y="41" type="line"/>
-    </contour>
-    <contour>
-      <point x="569" y="-95" type="line"/>
-      <point x="569" y="279" type="line"/>
-      <point x="422" y="279" type="line"/>
-      <point x="422" y="-95" type="line"/>
-    </contour>
-    <contour>
-      <point x="711" y="320" type="line"/>
-      <point x="281" y="320" type="line"/>
-      <point x="281" y="361" type="line"/>
-      <point x="711" y="361" type="line"/>
-    </contour>
-    <contour>
-      <point x="711" y="462" type="line"/>
-      <point x="281" y="462" type="line"/>
-      <point x="281" y="502" type="line"/>
-      <point x="711" y="502" type="line"/>
-    </contour>
-    <contour>
-      <point x="857" y="211" type="line"/>
-      <point x="857" y="611" type="line"/>
-      <point x="142" y="611" type="line"/>
-      <point x="142" y="211" type="line"/>
-    </contour>
-    <contour>
       <point x="394" y="625" type="line"/>
       <point x="394" y="855" type="line"/>
       <point x="252" y="855" type="line"/>
@@ -54,5 +24,41 @@ cid34063
       <point x="53" y="807" type="line"/>
       <point x="53" y="680" type="line"/>
     </contour>
+    <contour>
+      <point x="952" y="41" type="line"/>
+      <point x="952" y="171" type="line"/>
+      <point x="51" y="171" type="line"/>
+      <point x="51" y="41" type="line"/>
+    </contour>
+    <contour>
+      <point x="569" y="-95" type="line"/>
+      <point x="569" y="279" type="line"/>
+      <point x="422" y="279" type="line"/>
+      <point x="422" y="-95" type="line"/>
+    </contour>
+    <contour>
+      <point x="696" y="320" type="line"/>
+      <point x="298" y="320" type="line"/>
+      <point x="298" y="361" type="line"/>
+      <point x="696" y="361" type="line"/>
+    </contour>
+    <contour>
+      <point x="696" y="462" type="line"/>
+      <point x="298" y="462" type="line"/>
+      <point x="298" y="502" type="line"/>
+      <point x="696" y="502" type="line"/>
+    </contour>
+    <contour>
+      <point x="842" y="211" type="line"/>
+      <point x="842" y="611" type="line"/>
+      <point x="159" y="611" type="line"/>
+      <point x="159" y="211" type="line"/>
+    </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-20 14:34:59 +0000</string>
+    </dict>
+  </lib>
 </glyph>

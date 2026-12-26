@@ -47,14 +47,14 @@ cid12228
     <contour>
       <point x="586" y="850" type="curve"/>
       <point x="452" y="856" type="line"/>
-      <point x="444" y="555"/>
-      <point x="410" y="293"/>
-      <point x="291" y="146" type="curve"/>
-      <point x="324" y="130"/>
-      <point x="392" y="91"/>
-      <point x="416" y="73" type="curve"/>
-      <point x="533" y="245"/>
-      <point x="572" y="522"/>
+      <point x="443" y="529"/>
+      <point x="396" y="255"/>
+      <point x="278" y="119" type="curve"/>
+      <point x="310" y="102"/>
+      <point x="376" y="59"/>
+      <point x="399" y="40" type="curve"/>
+      <point x="520" y="202"/>
+      <point x="572" y="504"/>
     </contour>
     <contour>
       <point x="982" y="456" type="curve"/>

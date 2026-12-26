@@ -1,5 +1,15 @@
 # Changelog for V1 Revival Sans
 
+## 2026-12-27 *(v0.005)*
+
+*Very minor update, with only a design change to 嘟.*
+
+### Glyphs modified
+
+| Glyph name | Character | Reason |
+| ---------- | --------- | ------ |
+| uni561F | 嘟 | Improved design of the middle 者 component. |
+
 ## 2026-08-26 *(v0.004)*
 
 *This is a refinement update which improves the quality of several JP glyphs for which Iwata did not do a good job, mostly due to imbalanced proportions between radicals and components (placed too close to each other, leaving insufficient breathing room).*

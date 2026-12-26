@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni82E6" format="2">
+  <advance width="1000" height="1000"/>
+  <unicode hex="82E6"/>
+  <note>
+cid33853
+</note>
+  <outline>
+    <contour>
+      <point x="933" y="449" type="line"/>
+      <point x="933" y="478" type="line"/>
+      <point x="68" y="478" type="line"/>
+      <point x="68" y="449" type="line"/>
+    </contour>
+    <contour>
+      <point x="512" y="262" type="line"/>
+      <point x="512" y="627" type="line"/>
+      <point x="482" y="627" type="line"/>
+      <point x="482" y="262" type="line"/>
+    </contour>
+    <contour>
+      <point x="801" y="-23" type="line"/>
+      <point x="801" y="7" type="line"/>
+      <point x="210" y="7" type="line"/>
+      <point x="210" y="-23" type="line"/>
+    </contour>
+    <contour>
+      <point x="814" y="-67" type="line"/>
+      <point x="814" y="281" type="line"/>
+      <point x="193" y="281" type="line"/>
+      <point x="193" y="-70" type="line"/>
+      <point x="223" y="-70" type="line"/>
+      <point x="223" y="252" type="line"/>
+      <point x="785" y="252" type="line"/>
+      <point x="785" y="-67" type="line"/>
+    </contour>
+    <contour>
+      <point x="931" y="699" type="line"/>
+      <point x="931" y="728" type="line"/>
+      <point x="71" y="728" type="line"/>
+      <point x="71" y="699" type="line"/>
+    </contour>
+    <contour>
+      <point x="335" y="578" type="line"/>
+      <point x="335" y="830" type="line"/>
+      <point x="306" y="830" type="line"/>
+      <point x="306" y="578" type="line"/>
+    </contour>
+    <contour>
+      <point x="689" y="578" type="line"/>
+      <point x="689" y="830" type="line"/>
+      <point x="660" y="830" type="line"/>
+      <point x="660" y="578" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-20 14:34:56 +0000</string>
+    </dict>
+  </lib>
+</glyph>

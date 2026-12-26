@@ -12,16 +12,16 @@ cid62750
       <point x="51" y="686" type="line"/>
     </contour>
     <contour>
-      <point x="390" y="630" type="line"/>
-      <point x="390" y="855" type="line"/>
-      <point x="246" y="855" type="line"/>
-      <point x="246" y="630" type="line"/>
+      <point x="385" y="630" type="line"/>
+      <point x="385" y="855" type="line"/>
+      <point x="241" y="855" type="line"/>
+      <point x="241" y="630" type="line"/>
     </contour>
     <contour>
-      <point x="752" y="639" type="line"/>
-      <point x="752" y="855" type="line"/>
-      <point x="607" y="855" type="line"/>
-      <point x="607" y="639" type="line"/>
+      <point x="757" y="639" type="line"/>
+      <point x="757" y="855" type="line"/>
+      <point x="612" y="855" type="line"/>
+      <point x="612" y="639" type="line"/>
     </contour>
     <contour>
       <point x="952" y="79" type="line"/>

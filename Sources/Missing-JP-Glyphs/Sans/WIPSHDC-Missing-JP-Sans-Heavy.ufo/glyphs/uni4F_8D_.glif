@@ -61,16 +61,16 @@ cid10082
       <point x="543" y="187"/>
     </contour>
     <contour>
-      <point x="361" y="810" type="curve"/>
-      <point x="227" y="853" type="line"/>
-      <point x="178" y="714"/>
-      <point x="93" y="574"/>
-      <point x="5" y="486" type="curve"/>
-      <point x="28" y="449"/>
-      <point x="66" y="368"/>
-      <point x="77" y="332" type="curve"/>
-      <point x="189" y="449"/>
-      <point x="296" y="638"/>
+      <point x="377" y="809" type="curve"/>
+      <point x="242" y="853" type="line"/>
+      <point x="190" y="715"/>
+      <point x="100" y="577"/>
+      <point x="8" y="491" type="curve"/>
+      <point x="32" y="455"/>
+      <point x="70" y="374"/>
+      <point x="83" y="339" type="curve"/>
+      <point x="197" y="453"/>
+      <point x="309" y="639"/>
     </contour>
     <contour>
       <point x="147" y="563" type="line"/>
@@ -80,4 +80,10 @@ cid10082
       <point x="287" y="703" type="line"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-20 14:34:59 +0000</string>
+    </dict>
+  </lib>
 </glyph>

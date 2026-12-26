@@ -13,7 +13,7 @@
     <key>familyName</key>
     <string>WIPSHDC-Missing-JP-Sans</string>
     <key>openTypeHeadCreated</key>
-    <string>2026/04/11 20:01:38</string>
+    <string>2026/12/20 08:16:34</string>
     <key>openTypeHheaAscender</key>
     <integer>1160</integer>
     <key>openTypeHheaDescender</key>
@@ -85,7 +85,7 @@
     <key>versionMajor</key>
     <integer>0</integer>
     <key>versionMinor</key>
-    <integer>10</integer>
+    <integer>11</integer>
     <key>xHeight</key>
     <integer>543</integer>
   </dict>

@@ -1,5 +1,54 @@
 # Changelog for New Simplified Sans
 
+## 2026-12-27 *(v0.003)*
+
+*This long overdue update includes some random miscellaneous additions and modifications. However, a handful of glyphs have been moved to Design Fix repository because it has been determined that the redesign can work for the mainline Source Han Sans font. The glyph names have not been changed during the moving.*
+
+### Glyphs added
+
+| Glyph name | Character | Notes                                                |
+| ---------- | --------- | ---------------------------------------------------- |
+| uni4EB2    | 亲         |                                                      |
+| uni4ECA    | 今         |                                                      |
+| uni53D8    | 变         |                                                      |
+| uni6269    | 扩         |                                                      |
+| uni753B    | 画         | Improved design compared to Chiukong Gothic glyph |
+| uni76D7    | 盗         | Based on uni76D7 in the Missing JP Glyphs repository |
+| uni7ADE    | 竞         |                                                      |
+| uni8B66    | 警         |                                                      |
+| uni8BEF    | 误         |                                                      |
+| uni8F6C    | 转         |                                                      |
+| uni8FD4    | 返         |                                                      |
+| uni8FDC    | 远         |                                                      |
+| uni996E    | 饮         |                                                      |
+| uni9986    | 馆         |                                                      |
+| uni9AA8    | 骨         |                                                      |
+| uni9AD3    | 髓         |                                                      |
+| uni9E70    | 鹰         |                                                      |
+| u30EDD     | 𰻝        |                                                      |
+
+### Glyphs modified
+
+| Glyph name | Character | Notes                                                   |
+| ---------- | --------- | ------------------------------------------------------- |
+| uni5C49    | 屉         | Adjusted the bottom right 世 component to match the original CN glyph in ExtraLight |
+| uni8054    | 联         | Adjusted the right 关 component                          |
+
+### Glyphs removed
+
+| Glyph name | Character | Reason                                                    |
+| ---------- | --------- | --------------------------------------------------------- |
+| uni4E3D    | 丽         | Moved to Design Fix repository; glyph also modified there |
+| uni4E49    | 义         | Moved to Design Fix repository; glyph also modified there |
+| uni4E60    | 习         | Moved to Design Fix repository; glyph also modified there |
+| uni529E    | 办         | Moved to Design Fix repository                            |
+| uni6811    | 树         | Moved to Design Fix repository                            |
+| uni7535    | 电         | Moved to Design Fix repository                            |
+| uni95E8    | 门         | Moved to Design Fix repository                            |
+| uni95EE    | 问         | Moved to Design Fix repository                            |
+| uni95F4    | 间         | Moved to Design Fix repository                            |
+| uni98CE    | 风         | Moved to Design Fix repository                            |
+
 ## 2026-03-02 *(v0.002)*
 
 *This update includes some basic simplified characters which will form one of the first visual concepts of what this orthography will be, some of them which are part of HKSCS. Some design tweaks have also been done to existing characters.*

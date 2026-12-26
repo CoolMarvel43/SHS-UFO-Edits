@@ -39,7 +39,7 @@ cid45229
       <point x="534" y="252"/>
     </contour>
     <contour>
-      <point x="694" y="455" type="line"/>
+      <point x="693" y="455" type="line"/>
       <point x="693" y="622" type="line"/>
       <point x="588" y="622" type="line"/>
       <point x="588" y="455" type="line"/>
@@ -193,10 +193,4 @@ cid45229
       <point x="645" y="710" type="line"/>
     </contour>
   </outline>
-  <lib>
-    <dict>
-      <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-09-27 06:58:09 +0000</string>
-    </dict>
-  </lib>
 </glyph>

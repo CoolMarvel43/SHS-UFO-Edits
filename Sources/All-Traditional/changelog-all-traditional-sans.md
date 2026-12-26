@@ -1,5 +1,514 @@
 # Changelog for All Traditional Sans
 
+## 2026-12-27 *(v0.010)*
+
+*This update adds characters in the jf7000 Naming character set which do not have a JP glyph, in both Classic and Modern forms. It also includes full Big5/HKSCS support for characters with the 食 radical, and initial Big5 L2/HKSCS support for the 糹 radical. Plus some miscellaneous additions and refinements.*
+
+*However, at the same time, hundreds of characters have been moved to Design Fix repository, some of them renamed. The reason is because several glyphs are just simple bug fixes or proportion adjustments which can qualify for the mainline Source Han Sans font. The removed glyphs will indicate which characters are affected and their new glyph names (usually the target region suffix, e.g., .CN, .TW, .HK). Moving these glyphs was not an easy decision because of the different design policies between this repository and Adobe's.*
+
+### Glyphs added
+
+| Glyph name         | Character | Notes                                                                                                                                   |
+| ------------------ | --------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| uni36AC            | 㚬         | Part of jf7000 Naming                                                                                                                   |
+| uni36AC.inherited  | 㚬         | Part of jf7000 Naming, TW/Inherited variant with 勻 component                                                                            |
+| uni36C4            | 㛄         | Part of jf7000 Naming                                                                                                                   |
+| uni36E2            | 㛢         | Part of jf7000 Naming                                                                                                                   |
+| uni3DCD            | 㷍         | Part of jf7000 Naming                                                                                                                   |
+| uni3F08            | 㼈         | Part of jf7000 Naming                                                                                                                   |
+| uni4552            | 䕒         | Part of jf7000 Naming                                                                                                                   |
+| uni4552.inherited  | 䕒         | Part of jf7000 Naming, TW/Inherited variant with the split 艹 radical                                                                    |
+| uni4B2C            | 䬬         | Uncommon HKSCS character                                                                                                                |
+| uni4B2C.MN         | 䬬         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni4B37            | 䬷         | Uncommon HKSCS character                                                                                                                |
+| uni4B37.MN         | 䬷         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni4DBF            | 䶿         | Uncommon HKSCS character                                                                                                                |
+| uni4DBF.MN         | 䶿         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni4E3A.JP         | 为         | IPA Extended JP glyph form even though it did not appear in v1 Sans/Serif, also seen in Inherited forms                                 |
+| uni4EB7            | 亷         | Part of jf7000 Naming                                                                                                                   |
+| uni59A1            | 妡         | Part of jf7000 Naming                                                                                                                   |
+| uni59A6            | 妦         | Part of jf7000 Naming                                                                                                                   |
+| uni59A6.MN         | 妦         | Part of jf7000 Naming, modern variant                                                                                                   |
+| uni59C8.MN         | 姈         | Part of jf7000 Naming, modern variant                                                                                                   |
+| uni59CE            | 姎         | Part of jf7000 Naming                                                                                                                   |
+| uni59F3            | 姳         | Part of jf7000 Naming                                                                                                                   |
+| uni5A33            | 娳         | Part of jf7000 Naming                                                                                                                   |
+| uni5A38            | 娸         | Part of jf7000 Naming                                                                                                                   |
+| uni5A4D            | 婍         | Part of jf7000 Naming                                                                                                                   |
+| uni5A57            | 婗         | Part of jf7000 Naming                                                                                                                   |
+| uni5A81            | 媁         | Part of jf7000 Naming                                                                                                                   |
+| uni5A81.inherited  | 媁         | Part of jf7000 Naming, modern/Inherited variant                                                                                         |
+| uni5A83            | 媃         | Part of jf7000 Naming                                                                                                                   |
+| uni5AAE            | 媮         | Part of jf7000 Naming, Source Separation Rule character                                                                                 |
+| uni5ABA            | 媺         | Part of jf7000 Naming                                                                                                                   |
+| uni5ABA.CL1        | 媺         | Part of jf7000 Naming, another Classic variant                                                                                          |
+| uni5AC3            | 嫃         | Part of jf7000 Naming                                                                                                                   |
+| uni5AC3.MN         | 嫃         | Part of jf7000 Naming, modern variant                                                                                                   |
+| uni5AD5            | 嫕         | Part of jf7000 Naming                                                                                                                   |
+| uni5B03            | 嬃         | Part of jf7000 Naming                                                                                                                   |
+| uni5B11            | 嬑         | Part of jf7000 Naming                                                                                                                   |
+| uni5B11.CL1        | 嬑         | Part of jf7000 Naming, another Classic/Inherited variant                                                                                |
+| uni5B23            | 嬣         | Part of jf7000 Naming                                                                                                                   |
+| uni5B2B            | 嬫         | Part of jf7000 Naming                                                                                                                   |
+| uni5B46            | 孆         | Part of jf7000 Naming                                                                                                                   |
+| uni5B4D            | 孍         | Part of jf7000 Naming                                                                                                                   |
+| uni5C1B            | 尛         | Part of jf7000 Naming                                                                                                                   |
+| uni5C8D            | 岍         | Part of jf7000 Naming                                                                                                                   |
+| uni5C8D.MN         | 岍         | Part of jf7000 Naming, modern variant. Also follows the JP glyph as seen in v1 Serif.                                                   |
+| uni5D21            | 崡         | Part of jf7000 Naming                                                                                                                   |
+| uni5D21.MN2        | 崡         | Part of jf7000 Naming, modern variant                                                                                                   |
+| uni5E92            | 庒         | Part of jf7000 Naming                                                                                                                   |
+| uni60EA            | 惪         | Part of jf7000 Naming, Source Separation Rule character                                                                                 |
+| uni6181            | 憁         | Uncommon HKSCS character, made 悤 component more suitable for Chinese use                                                                |
+| uni66CC            | 曌         | Adjusted Chiukong Gothic glyph                                                                                                          |
+| uni66CC.inherited  | 曌         | Adjusted Chiukong Gothic glyph and changed the top 明 component to Inherited forms                                                       |
+| uni68AC            | 梬         | Uncommon Big5 L2 character                                                                                                              |
+| uni6932            | 椲         | Part of jf7000 Naming                                                                                                                   |
+| uni6932.inherited  | 椲         | Part of jf7000 Naming, modern/Inherited variant                                                                                         |
+| uni695F            | 楟         | Part of jf7000 Naming                                                                                                                   |
+| uni69FA            | 槺         | Part of jf7000 Naming                                                                                                                   |
+| uni6A2C            | 樬         | Uncommon HKSCS character, made 悤 component more suitable for Chinese use                                                                |
+| uni6D84            | 涄         | Uncommon Big5 L2 character                                                                                                              |
+| uni6DB5.MN2        | 涵         | Part of jf7000 Base, modern variant                                                                                                     |
+| uni6EA6            | 溦         | Part of jf7000 Naming                                                                                                                   |
+| uni6EA6.CL1        | 溦         | Part of jf7000 Naming, another Classic variant                                                                                          |
+| uni6F63            | 潣         | Part of jf7000 Naming                                                                                                                   |
+| uni7255            | 牕         | Uncommon HKSCS character, made 悤 component more suitable for Chinese use                                                                |
+| uni73B4            | 玴         | Part of jf7000 Naming                                                                                                                   |
+| uni73B6            | 玶         | Part of jf7000 Naming                                                                                                                   |
+| uni73F3            | 珳         | Part of jf7000 Naming                                                                                                                   |
+| uni74B8            | 璸         | Part of jf7000 Naming                                                                                                                   |
+| uni74C5            | 瓅         | Part of jf7000 Naming                                                                                                                   |
+| uni78D8            | 磘         | Part of jf7000 Naming                                                                                                                   |
+| uni795C.MN2        | 祜         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni7991.MN2        | 禑         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni7994.MN2        | 禔         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni7ABB            | 窻         | Uncommon HKSCS character, made 悤 component more suitable for Chinese use                                                                |
+| uni7B2D.MN         | 笭         | Part of jf7000 Naming, modern variant                                                                                                   |
+| uni7C42.MN         | 籂         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni7CFC            | 糼         | Uncommon HKSCS character                                                                                                                |
+| uni7CFD            | 糽         | Uncommon Big5 L2 character                                                                                                              |
+| uni7D01            | 紁         | Uncommon Big5 L2 character (⿰糸叉)                                                                                                        |
+| uni7D01.JP         | 紁         | Uncommon Big5 L2 character, follows v1 JP Serif form (⿰糸义)                                                                              |
+| uni7D01.MN         | 紁         | Uncommon Big5 L2 character, modern variant (⿰糸义)                                                                                        |
+| uni7D0C            | 紌         | Uncommon Big5 L2 character                                                                                                              |
+| uni7D0E            | 紎         | Uncommon Big5 L2 character                                                                                                              |
+| uni7D1F            | 紟         | Uncommon Big5 L2 character                                                                                                              |
+| uni7D28            | 紨         | Uncommon Big5 L2 character                                                                                                              |
+| uni7D36            | 紶         | Uncommon Big5 L2 character                                                                                                              |
+| uni7E4C            | 繌         | Uncommon Big5 L2 character                                                                                                              |
+| uni7FFE            | 翾         | Part of jf7000 Naming, standardised the left 睘 component                                                                                |
+| uni7FFE.MN2        | 翾         | Part of jf7000 Naming, standardised the left 睘 component, modern variant                                                                |
+| uni8232.MN         | 舲         | Part of jf7000 Naming, modern variant                                                                                                   |
+| uni82F1.inherited  | 英         | Split the 艹 radical; the glyph is based on the uni82F1 glyph in the Missing JP Glyphs repository                                        |
+| uni837A            | 荺         | Part of jf7000 Naming                                                                                                                   |
+| uni837A.CL1        | 荺         | Part of jf7000 Naming, split 艹 radical                                                                                                  |
+| uni837A.CL2        | 荺         | Part of jf7000 Naming, another Classic variant where the bottom right 勻 component is the TW/Inherited form but the 艹 radical is unsplit |
+| uni8432            | 萲         | Part of jf7000 Naming                                                                                                                   |
+| uni8432.inherited  | 萲         | Part of jf7000 Naming, Inherited variant with the split 艹 radical                                                                       |
+| uni8565            | 蕥         | Part of jf7000 Naming                                                                                                                   |
+| uni8565.inherited  | 蕥         | Part of jf7000 Naming, Inherited variant with the split 艹 radical                                                                       |
+| uni85B3            | 薳         | Part of jf7000 Naming                                                                                                                   |
+| uni85B3.MN         | 薳         | Part of jf7000 Naming, modern variant                                                                                                   |
+| uni85B3.MN3        | 薳         | Part of jf7000 Naming, another modern or standard Inherited Glyphs variant                                                              |
+| uni85B3.inherited2 | 薳         | Part of jf7000 Naming, just with the split 艹 radical (variant Inherited Glyphs variant)                                                 |
+| uni8B1A.MN         | 謚         | Part of jf7000 Naming                                                                                                                   |
+| uni8FB3            | 辳         | Part of jf7000 Naming                                                                                                                   |
+| uni98E3.MN         | 飣         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni98E5.MN         | 飥         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni98E6.MN         | 飦         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni98EC            | 飬         | Uncommon HKSCS character                                                                                                                |
+| uni98EC.MN         | 飬         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni98F5            | 飵         | Uncommon HKSCS character                                                                                                                |
+| uni98F5.MN         | 飵         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni98F6.MN         | 飶         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni98F9            | 飹         | Uncommon Big5 L2 character                                                                                                              |
+| uni98F9.MN         | 飹         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni98FA            | 飺         | Uncommon Big5 L2 character                                                                                                              |
+| uni9900            | 餀         | Uncommon Big5 L2 character                                                                                                              |
+| uni9900.MN         | 餀         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9900.MN3        | 餀         | Uncommon Big5 L2 character, modern variant with the split 艹 radical                                                                     |
+| uni9900.inherited  | 餀         | Uncommon Big5 L2 character, Inherited Glyphs variant with the split 艹 radical                                                           |
+| uni9902.MN         | 餂         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9902.MN3        | 餂         | Uncommon Big5 L2 character, modern variant closer to Taiwan forms                                                                       |
+| uni9902.inherited  | 餂         | Uncommon Big5 L2 character, Inherited variant                                                                                           |
+| uni9907.MN         | 餇         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9908.MN         | 餈         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni990E            | 餎         | Uncommon HKSCS character                                                                                                                |
+| uni990E.MN         | 餎         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni9914.MN         | 餔         | Part of jf7000 Taiwan, modern variant                                                                                                   |
+| uni9915.MN         | 餕         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9916.MN         | 餖         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9917.MN         | 餗         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9919            | 餙         | Uncommon HKSCS character                                                                                                                |
+| uni9919.MN         | 餙         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni991C.MN         | 餜         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni991F.MN         | 餟         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9924.MN         | 餤         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9925            | 餥         | Uncommon Big5 L2 character                                                                                                              |
+| uni9927.MN         | 餧         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9929            | 餩         | Uncommon Big5 L2 character                                                                                                              |
+| uni9929.MN         | 餩         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9929.inherited  | 餩         | Uncommon Big5 L2 character, Inherited variant (also follows the v1 JP glyph in Serif)                                                   |
+| uni992A.MN         | 餪         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni992B.MN         | 餫         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni992D            | 餭         | Uncommon Big5 L2 character                                                                                                              |
+| uni992D.MN         | 餭         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni992F            | 餯         | Uncommon Big5 L2 character                                                                                                              |
+| uni992F.MN         | 餯         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9930.MN         | 餰         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9931.MN         | 餱         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9932.MN         | 餲         | Part of jf7000 Taiwan                                                                                                                   |
+| uni9932.MN3        | 餲         | Part of jf7000 Taiwan, MN3 variant where 曷 follows more closely to Taiwan forms                                                         |
+| uni9939.MN         | 餹         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni993A.MN         | 餺         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni993A.MN3        | 餺         | Uncommon Big5 L2 character, modern variant closer to Taiwan forms                                                                       |
+| uni993B.MN         | 餻         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni9940.MN         | 饀         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni9941.MN         | 饁         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9947.MN         | 饇         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9947.MN3        | 饇         | Uncommon Big5 L2 character, modern variant closer to Taiwan forms                                                                       |
+| uni9947.inherited  | 饇         | Uncommon Big5 L2 character, Inherited variant                                                                                           |
+| uni994D.MN1        | 饍         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni994D.MN2        | 饍         | Uncommon HKSCS character, another modern variant with the 善 component following TW forms                                                |
+| uni994E.MN         | 饎         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9950.MN         | 饐         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9953            | 饓         | Uncommon Big5 L2 character                                                                                                              |
+| uni9953.MN         | 饓         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9956            | 饖         | Uncommon Big5 L2 character                                                                                                              |
+| uni9956.MN         | 饖         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9958.MN         | 饘         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9959.MN         | 饙         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni995B.MN         | 饛         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni995B.MN3        | 饛         | Uncommon Big5 L2 character, modern variant with the split 艹 radical                                                                     |
+| uni995B.inherited  | 饛         | Uncommon Big5 L2 character, Inherited Glyphs variant with the split 艹 radical                                                           |
+| uni995D            | 饝         | Uncommon HKSCS character                                                                                                                |
+| uni995D.MN         | 饝         | Uncommon HKSCS character, modern variant                                                                                                |
+| uni995F.MN         | 饟         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9961            | 饡         | Uncommon Big5 L2 character                                                                                                              |
+| uni9961.MN         | 饡         | Uncommon Big5 L2 character, modern variant                                                                                              |
+| uni9F62.MN         | 齢         | Japanese Shinjitai character, modern variant                                                                                            |
+| u26083             | 𦂃        | Uncommon HKSCS character                                                                                                                |
+| u28956             | 𨥖        | Uncommon HKSCS character                                                                                                                |
+| u29720             | 𩜠        | Uncommon HKSCS character                                                                                                                |
+| u29720.MN          | 𩜠        | Uncommon HKSCS character, modern variant                                                                                                |
+| u29732             | 𩜲        | Uncommon HKSCS character                                                                                                                |
+| u29732.MN          | 𩜲        | Uncommon HKSCS character, modern variant                                                                                                |
+| u297D4             | 𩟔        | Uncommon HKSCS character                                                                                                                |
+| u297D4.MN          | 𩟔        | Uncommon HKSCS character, modern variant                                                                                                |
+| u29A28             | 𩨨        | Uncommon HKSCS character                                                                                                                |
+| u29A4D             | 𩩍        | Uncommon HKSCS character                                                                                                                |
+| u2A736             | 𪜶        | Part of jf7000 Taiwan, also added in Source Han Sans v2.005.                                                                            |
+
+### Glyphs modified
+
+| Glyph name        | Character | Notes                                                                                                                   |
+| ----------------- | --------- | ----------------------------------------------------------------------------------------------------------------------- |
+| uni4E3D.inherited | 丽         | Optically adjusted glyph design                                                                                         |
+| uni4F41           | 佁         | Redesigned left 亻 radical to JP-style                                                                                   |
+| uni4FEC           | 俬         | Redesigned left 亻 radical to JP-style in ExtraLight                                                                     |
+| uni54B4.MN        | 咴         | Adjusted balance of the 𠂇 component                                                                                    |
+| uni69A3           | 榣         | Redesigned glyph to make it more JP-like                                                                                |
+| uni713F           | 焿         | Adjusted the balance of the right 庚 component                                                                           |
+| uni8054           | 联         | Adjusted the right 关 component                                                                                          |
+| uni82A1.MN3       | 芡         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni82A1.inherited | 芡         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni833F.CL1       | 茿         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni833F.CL2       | 茿         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni83C1.inherited | 菁         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni83E9.inherited | 菩         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni8423.inherited | 萣         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni8499.MN3       | 蒙         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni8499.inherited | 蒙         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni84FC.MN3       | 蓼         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni84FC.inherited | 蓼         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni8500.inherited | 蔀         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni8584.inherited | 薄         | Adjusted the design of the top split 艹 radical                                                                          |
+| uni8DEB           | 跫         | Used the TW glyph as the base for the bottom 足 component as it looks closer to the original unreleased uni8DEB-JP glyph |
+| uni98E2.MN        | 飢         | Fixed the 乚 bezier stroke quality                                                                                       |
+| uni9ACD           | 髍         | Fixed a slightly misaligned shape in the 麻 component                                                                    |
+| u23350            | 𣍐        | Adjusted the balance of the left 勿 component in ExtraLight                                                              |
+| u249DF            | 𤧟        | Adjusted the balance of the inner 口 component in the 亭 component                                                        |
+
+### Glyphs removed
+
+| Glyph name        | Character | Reason                                                    | New glyph name in Design Fix repository |
+| ----------------- | --------- | --------------------------------------------------------- | --------------------------------------- |
+| uni35AD.MN        | 㖭         | Moved to Design Fix repository                            | uni35AD                                 |
+| uni35CE           | 㗎         | Moved to Design Fix repository                            | uni35CE                                 |
+| uni3603           | 㘃         | Moved to Design Fix repository                            | uni3603                                 |
+| uni3A52           | 㩒         | Moved to Design Fix repository                            | uni3A52                                 |
+| uni3B7B.MN        | 㭻         | Moved to Design Fix repository                            | uni3B7B                                 |
+| uni3E74           | 㹴         | Moved to Design Fix repository                            | uni3E74                                 |
+| uni4E3D           | 丽         | Moved to Design Fix repository; glyph also modified there | uni4E3D.HK                              |
+| uni4E93           | 亓         | Moved to Design Fix repository                            | uni4E93                                 |
+| uni4F28.inherited | 伨         | Moved to Design Fix repository                            | uni4F28.HK                              |
+| uni4FAF           | 侯         | Moved to Design Fix repository                            | uni4FAF.CN                              |
+| uni4FCF.MN        | 俏         | Moved to Design Fix repository                            | uni4FCF.CN                              |
+| uni5018.MN        | 倘         | Moved to Design Fix repository                            | uni5018.CN                              |
+| uni5019           | 候         | Moved to Design Fix repository                            | uni5019.CN                              |
+| uni5029.MN        | 倩         | Moved to Design Fix repository                            | uni5029.CN                              |
+| uni503C           | 值         | Moved to Design Fix repository                            | uni503C.HK                              |
+| uni507A           | 偺         | Moved to Design Fix repository                            | uni507A.TW                              |
+| uni507A.JP        | 偺         | Moved to Design Fix repository                            | uni507A                                 |
+| uni50AF.inherited | 傯         | Moved to Design Fix repository                            | uni50AF.TW                              |
+| uni516C           | 公         | Moved to Design Fix repository                            | uni516C.E0101                           |
+| uni5187           | 冇         | Moved to Design Fix repository                            | uni5187                                 |
+| uni51A7           | 冧         | Moved to Design Fix repository                            | uni51A7                                 |
+| uni528F           | 劏         | Moved to Design Fix repository                            | uni528F                                 |
+| uni5340.inherited | 區         | Moved to Design Fix repository; glyph also modified there | uni5340.TW                              |
+| uni53F6           | 叶         | Moved to Design Fix repository                            | uni53F6                                 |
+| uni5454           | 呔         | Moved to Design Fix repository                            | uni5454                                 |
+| uni546F.MN        | 呯         | Moved to Design Fix repository                            | uni546F                                 |
+| uni5478           | 呸         | Moved to Design Fix repository                            | uni5478                                 |
+| uni5497           | 咗         | Moved to Design Fix repository                            | uni5497                                 |
+| uni549A.MN        | 咚         | Moved to Design Fix repository                            | uni549A                                 |
+| uni54D6           | 哖         | Moved to Design Fix repository                            | uni54D6                                 |
+| uni54E5.MN        | 哥         | Moved to Design Fix repository                            | uni54E5.CN                              |
+| uni54E7           | 哧         | Moved to Design Fix repository                            | uni54E7                                 |
+| uni54EA           | 哪         | Moved to Design Fix repository                            | uni54EA                                 |
+| uni54EA.MN        | 哪         | Moved to Design Fix repository                            | uni54EA.CN                              |
+| uni5511           | 唑         | Moved to Design Fix repository                            | uni5511                                 |
+| uni5513           | 唓         | Moved to Design Fix repository                            | uni5513                                 |
+| uni551E           | 唞         | Moved to Design Fix repository                            | uni551E                                 |
+| uni552D           | 唭         | Moved to Design Fix repository                            | uni552D                                 |
+| uni5530           | 唰         | Moved to Design Fix repository                            | uni5530                                 |
+| uni5543           | 啃         | Moved to Design Fix repository                            | uni5543                                 |
+| uni555D           | 啝         | Moved to Design Fix repository                            | uni555D.CN                              |
+| uni5569           | 啩         | Moved to Design Fix repository                            | uni5569                                 |
+| uni556A           | 啪         | Moved to Design Fix repository                            | uni556A                                 |
+| uni556B.MN        | 啫         | Moved to Design Fix repository                            | uni556B                                 |
+| uni5571           | 啱         | Moved to Design Fix repository                            | uni5571                                 |
+| uni5572.MN        | 啲         | Moved to Design Fix repository                            | uni5572                                 |
+| uni5575           | 啵         | Moved to Design Fix repository                            | uni5575                                 |
+| uni559E           | 喞         | Moved to Design Fix repository                            | uni559E.CN                              |
+| uni55B1           | 喱         | Moved to Design Fix repository                            | uni55B1                                 |
+| uni55B3           | 喳         | Moved to Design Fix repository                            | uni55B3                                 |
+| uni55B5           | 喵         | Moved to Design Fix repository                            | uni55B5                                 |
+| uni55B5.inherited | 喵         | Moved to Design Fix repository                            | uni55B5.TW                              |
+| uni55BC           | 喼         | Moved to Design Fix repository                            | uni55BC.HK                              |
+| uni55D4.MN        | 嗔         | Moved to Design Fix repository                            | uni55D4.HK                              |
+| uni55F0           | 嗰         | Moved to Design Fix repository                            | uni55F0                                 |
+| uni55F2           | 嗲         | Moved to Design Fix repository                            | uni55F2.TW                              |
+| uni560C           | 嘌         | Moved to Design Fix repository                            | uni560C                                 |
+| uni5613           | 嘓         | Moved to Design Fix repository                            | uni5613                                 |
+| uni561E           | 嘞         | Moved to Design Fix repository                            | uni561E                                 |
+| uni561F.MN        | 嘟         | Moved to Design Fix repository; glyph also modified there | uni561F                                 |
+| uni5622           | 嘢         | Moved to Design Fix repository                            | uni5622                                 |
+| uni5625           | 嘥         | Moved to Design Fix repository                            | uni5625                                 |
+| uni562E           | 嘮         | Moved to Design Fix repository                            | uni562E                                 |
+| uni5665           | 噥         | Moved to Design Fix repository                            | uni5665                                 |
+| uni5679           | 噹         | Moved to Design Fix repository                            | uni5679                                 |
+| uni56A1           | 嚡         | Moved to Design Fix repository                            | uni56A1                                 |
+| uni56BE.inherited | 嚾         | Moved to Design Fix repository                            | uni56BE                                 |
+| uni56C6.inherited | 囆         | Moved to Design Fix repository                            | uni56C6                                 |
+| uni56DB.MN        | 四         | Moved to Design Fix repository                            | uni56DB.CN                              |
+| uni56EA           | 囪         | Moved to Design Fix repository                            | uni56EA                                 |
+| uni570A.MN        | 圊         | Moved to Design Fix repository                            | uni570A.CN                              |
+| uni574E.MN        | 坎         | Moved to Design Fix repository                            | uni574E.CN                              |
+| uni57C2           | 埂         | Moved to Design Fix repository                            | uni57C2                                 |
+| uni57F4.MN        | 埴         | Moved to Design Fix repository                            | uni57F4.HK                              |
+| uni5807           | 堇         | Moved to Design Fix repository                            | uni5807                                 |
+| uni586B           | 填         | Moved to Design Fix repository                            | uni586B.HK                              |
+| uni5916.MN        | 外         | Moved to Design Fix repository                            | uni5916.TW                              |
+| uni5920           | 夠         | Moved to Design Fix repository                            | uni5920.TW                              |
+| uni5929.MN        | 天         | Moved to Design Fix repository                            | uni5929.CN                              |
+| uni5950           | 奐         | Moved to Design Fix repository                            | uni5950                                 |
+| uni5C64.MN        | 層         | Moved to Design Fix repository                            | uni5C64.CN                              |
+| uni5DD4           | 巔         | Moved to Design Fix repository                            | uni5DD4.HK                              |
+| uni5E2E.MN        | 帮         | Moved to Design Fix repository                            | uni5E2E.HK                              |
+| uni5E3F           | 帿         | Moved to Design Fix repository                            | uni5E3F                                 |
+| uni5F12           | 弒         | Moved to Design Fix repository                            | uni5F12                                 |
+| uni6050.MN3       | 恐         | Moved to Design Fix repository                            | uni6050.TW                              |
+| uni6084.MN        | 悄         | Moved to Design Fix repository                            | uni6084.CN                              |
+| uni60A8.MN        | 您         | Moved to Design Fix repository                            | uni60A8.CN                              |
+| uni611F.MN3       | 感         | Moved to Design Fix repository                            | uni611F.TW                              |
+| uni614E           | 慎         | Moved to Design Fix repository                            | uni614E.HK                              |
+| uni61F1.CL1       | 懱         | Moved to Design Fix repository                            | uni61F1                                 |
+| uni6225           | 戥         | Moved to Design Fix repository                            | uni6225                                 |
+| uni624D.MN        | 才         | Moved to Design Fix repository                            | uni624D.CN                              |
+| uni6266           | 扦         | Moved to Design Fix repository                            | uni6266                                 |
+| uni62C3           | 拃         | Moved to Design Fix repository                            | uni62C3                                 |
+| uni62CB           | 拋         | Moved to Design Fix repository                            | uni62CB                                 |
+| uni634E.MN        | 捎         | Moved to Design Fix repository                            | uni634E.CN                              |
+| uni6399.MN        | 掙         | Moved to Design Fix repository                            | uni6399.CN                              |
+| uni63F8           | 揸         | Moved to Design Fix repository                            | uni63F8.CN                              |
+| uni63FC           | 揼         | Moved to Design Fix repository                            | uni63FC                                 |
+| uni63FE           | 揾         | Moved to Design Fix repository                            | uni63FE                                 |
+| uni6443           | 摃         | Moved to Design Fix repository                            | uni6443                                 |
+| uni6482           | 撂         | Moved to Design Fix repository                            | uni6482                                 |
+| uni64A2           | 撢         | Moved to Design Fix repository                            | uni64A2                                 |
+| uni64CF.inherited | 擏         | Moved to Design Fix repository                            | uni64CF                                 |
+| uni6506           | 攆         | Moved to Design Fix repository                            | uni6506                                 |
+| uni6530           | 攰         | Moved to Design Fix repository                            | uni6530                                 |
+| uni6642.MN3       | 時         | Moved to Design Fix repository                            | uni6642.TW                              |
+| uni66DE.inherited | 曞         | Moved to Design Fix repository                            | uni66DE                                 |
+| uni67E5           | 查         | Moved to Design Fix repository                            | uni67E5                                 |
+| uni690D.MN        | 植         | Moved to Design Fix repository                            | uni690D.HK                              |
+| uni696E.MN        | 楮         | Moved to Design Fix repository                            | uni696E.CN                              |
+| uni69D9           | 槙         | Moved to Design Fix repository; glyph also modified there | uni69D9.HK                              |
+| uni6A57.MN3       | 橗         | Moved to Design Fix repository                            | uni6A57                                 |
+| uni6ADD.MN        | 櫝         | Moved to Design Fix repository                            | uni6ADD.CN                              |
+| uni6B76.inherited | 歶         | Moved to Design Fix repository                            | uni6B76.HK                              |
+| uni6B96.MN        | 殖         | Moved to Design Fix repository                            | uni6B96.HK                              |
+| uni6C15           | 氕         | Moved to Design Fix repository                            | uni6C15                                 |
+| uni6C18           | 氘         | Moved to Design Fix repository                            | uni6C18                                 |
+| uni6C1A           | 氚         | Moved to Design Fix repository                            | uni6C1A                                 |
+| uni6C21.MN        | 氡         | Moved to Design Fix repository                            | uni6C21                                 |
+| uni6C2A           | 氪         | Moved to Design Fix repository                            | uni6C2A                                 |
+| uni6C30.MN        | 氰         | Moved to Design Fix repository                            | uni6C30                                 |
+| uni6C39           | 氹         | Moved to Design Fix repository                            | uni6C39.HK                              |
+| uni6C46           | 汆         | Moved to Design Fix repository                            | uni6C46.TW                              |
+| uni6C69           | 汩         | Moved to Design Fix repository                            | uni6C69                                 |
+| uni6C8E.MN        | 沎         | Moved to Design Fix repository                            | uni6C8E.HK                              |
+| uni6C9B           | 沛         | Moved to Design Fix repository                            | uni6C9B                                 |
+| uni6CB7           | 沷         | Moved to Design Fix repository                            | uni6CB7                                 |
+| uni6CF5           | 泵         | Moved to Design Fix repository                            | uni6CF5                                 |
+| uni6DE8.MN        | 淨         | Moved to Design Fix repository                            | uni6DE8.CN                              |
+| uni6E03.inherited | 渃         | Moved to Design Fix repository                            | uni6E03                                 |
+| uni6E2A.inherited | 渪         | Moved to Design Fix repository                            | uni6E2A                                 |
+| uni6E61.inherited | 湡         | Moved to Design Fix repository                            | uni6E61                                 |
+| uni6EC7.MN        | 滇         | Moved to Design Fix repository                            | uni6EC7.HK                              |
+| uni6F11.CL2b      | 漑         | Moved to Design Fix repository                            | uni6F11.E0102                           |
+| uni6F72.MN        | 潲         | Moved to Design Fix repository                            | uni6F72                                 |
+| uni6FAB.inherited | 澫         | Moved to Design Fix repository                            | uni6FAB                                 |
+| uni6FFF.inherited | 濿         | Moved to Design Fix repository                            | uni6FFF                                 |
+| uni7006.MN        | 瀆         | Moved to Design Fix repository                            | uni7006.CN                              |
+| uni700E.CL1       | 瀎         | Moved to Design Fix repository                            | uni700E                                 |
+| uni701E.MN        | 瀞         | Moved to Design Fix repository                            | uni701E.HK                              |
+| uni7070.MN        | 灰         | Moved to Design Fix repository                            | uni7070.CN                              |
+| uni70EF           | 烯         | Moved to Design Fix repository                            | uni70EF                                 |
+| uni710A           | 焊         | Moved to Design Fix repository                            | uni710A                                 |
+| uni7117           | 焗         | Moved to Design Fix repository                            | uni7117                                 |
+| uni7165           | 煥         | Moved to Design Fix repository                            | uni7165                                 |
+| uni722D.MN        | 爭         | Moved to Design Fix repository                            | uni722D.CN                              |
+| uni722F.MN        | 爯         | Moved to Design Fix repository                            | uni722F.CN                              |
+| uni7258.MN        | 牘         | Moved to Design Fix repository                            | uni7258.CN                              |
+| uni72A1.inherited | 犡         | Moved to Design Fix repository                            | uni72A1                                 |
+| uni72A2.MN        | 犢         | Moved to Design Fix repository                            | uni72A2.CN                              |
+| uni7301           | 猁         | Moved to Design Fix repository                            | uni7301                                 |
+| uni7319.MN        | 猙         | Moved to Design Fix repository                            | uni7319.CN                              |
+| uni731C.MN        | 猜         | Moved to Design Fix repository                            | uni731C.E0101                           |
+| uni740D           | 琍         | Moved to Design Fix repository                            | uni740D                                 |
+| uni7471.MN        | 瑱         | Moved to Design Fix repository                            | uni7471.HK                              |
+| uni752D           | 甭         | Moved to Design Fix repository                            | uni752D                                 |
+| uni7684           | 的         | Moved to Design Fix repository                            | uni7684.E0101                           |
+| uni76D4.MN        | 盔         | Moved to Design Fix repository                            | uni76D4.CN                              |
+| uni76EF           | 盯         | Moved to Design Fix repository                            | uni76EF                                 |
+| uni76F4.MN        | 直         | Moved to Design Fix repository                            | uni76F4.HK                              |
+| uni771F           | 真         | Moved to Design Fix repository                            | uni771F.HK                              |
+| uni7744.MN        | 睄         | Moved to Design Fix repository                            | uni7744                                 |
+| uni775B.MN        | 睛         | Moved to Design Fix repository                            | uni775B.CN                              |
+| uni775C.MN        | 睜         | Moved to Design Fix repository                            | uni775C.CN                              |
+| uni7779.MN        | 睹         | Moved to Design Fix repository                            | uni7779.CN                              |
+| uni777A           | 睺         | Moved to Design Fix repository                            | uni777A                                 |
+| uni7785           | 瞅         | Moved to Design Fix repository                            | uni7785                                 |
+| uni778B.MN        | 瞋         | Moved to Design Fix repository                            | uni778B.HK                              |
+| uni77D7.MN        | 矗         | Moved to Design Fix repository                            | uni77D7.HK                              |
+| uni781F           | 砟         | Moved to Design Fix repository                            | uni781F                                 |
+| uni7850           | 硐         | Moved to Design Fix repository                            | uni7850                                 |
+| uni7889.MN        | 碉         | Moved to Design Fix repository                            | uni7889                                 |
+| uni7921           | 礡         | Moved to Design Fix repository                            | uni7921                                 |
+| uni7923.CL1       | 礣         | Moved to Design Fix repository                            | uni7923                                 |
+| uni7962           | 祢         | Moved to Design Fix repository                            | uni7962.KR                              |
+| uni7A0D.MN        | 稍         | Moved to Design Fix repository                            | uni7A0D.CN                              |
+| uni7A31.MN        | 稱         | Moved to Design Fix repository                            | uni7A31.CN                              |
+| uni7A39.MN        | 稹         | Moved to Design Fix repository                            | uni7A39.HK                              |
+| uni7A69.MN        | 穩         | Moved to Design Fix repository                            | uni7A69.TW                              |
+| uni7B72.MN        | 筲         | Moved to Design Fix repository                            | uni7B72.CN                              |
+| uni7B8F.MN        | 箏         | Moved to Design Fix repository                            | uni7B8F.CN                              |
+| uni7B90.MN        | 箐         | Moved to Design Fix repository                            | uni7B90.CN                              |
+| uni7C91           | 粑         | Moved to Design Fix repository                            | uni7C91                                 |
+| uni7CA9           | 粩         | Moved to Design Fix repository                            | uni7CA9                                 |
+| uni7F6E.MN        | 置         | Moved to Design Fix repository                            | uni7F6E.HK                              |
+| uni7F7E.MN        | 罾         | Moved to Design Fix repository                            | uni7F7E.CN                              |
+| uni7FBF.MN2       | 羿         | Moved to Design Fix repository                            | uni7FBF.TW                              |
+| uni7FE5.MN2       | 翥         | Moved to Design Fix repository                            | uni7FE5.TW                              |
+| uni7FEC.MN2       | 翬         | Moved to Design Fix repository                            | uni7FEC.TW                              |
+| uni7FF1.MN2       | 翱         | Moved to Design Fix repository                            | uni7FF1                                 |
+| uni7FF9.MN2       | 翹         | Moved to Design Fix repository                            | uni7FF9                                 |
+| uni808F           | 肏         | Moved to Design Fix repository                            | uni808F                                 |
+| uni80BD           | 肽         | Moved to Design Fix repository                            | uni80BD                                 |
+| uni80DC           | 胜         | Moved to Design Fix repository                            | uni80DC                                 |
+| uni8137           | 脷         | Moved to Design Fix repository                            | uni8137                                 |
+| uni8148.MN        | 腈         | Moved to Design Fix repository                            | uni8148                                 |
+| uni81B6           | 膶         | Moved to Design Fix repository                            | uni81B6                                 |
+| uni8291.inherited | 芑         | Moved to Design Fix repository                            | uni8291.TW                              |
+| uni831C           | 茜         | Moved to Design Fix repository                            | uni831C                                 |
+| uni831C.inherited | 茜         | Moved to Design Fix repository                            | uni831C.TW                              |
+| uni833F.MN3       | 茿         | Moved to Design Fix repository; glyph also modified there | uni833F                                 |
+| uni83C1.MN        | 菁         | Moved to Design Fix repository                            | uni83C1.CN                              |
+| uni83C1.MN3       | 菁         | Moved to Design Fix repository; glyph also modified there | uni83C1.HK                              |
+| uni8418           | 萘         | Moved to Design Fix repository                            | uni8418                                 |
+| uni8418.inherited | 萘         | Moved to Design Fix repository; glyph also modified there | uni8418.HK                              |
+| uni84A8.MN        | 蒨         | Moved to Design Fix repository                            | uni84A8.CN                              |
+| uni84A8.MN3       | 蒨         | Moved to Design Fix repository                            | uni84A8.HK                              |
+| uni8584           | 薄         | Moved to Design Fix repository                            | uni8584.CN                              |
+| uni865E           | 虞         | Moved to Design Fix repository                            | uni865E.E0101                           |
+| uni86BA.MN        | 蚺         | Moved to Design Fix repository                            | uni86BA                                 |
+| uni86D0           | 蛐         | Moved to Design Fix repository                            | uni86D0                                 |
+| uni8768           | 蝨         | Moved to Design Fix repository                            | uni8768.CN                              |
+| uni8803           | 蠃         | Moved to Design Fix repository                            | uni8803.E0101                           |
+| uni897F.MN        | 西         | Moved to Design Fix repository                            | uni897F.CN                              |
+| uni898A.inherited | 覊         | Moved to Design Fix repository                            | uni898A.CN                              |
+| uni89BF           | 覿         | Moved to Design Fix repository                            | uni89BF                                 |
+| uni89BF.MN        | 覿         | Moved to Design Fix repository                            | uni89BF.CN                              |
+| uni8B0A           | 謊         | Moved to Design Fix repository                            | uni8B0A                                 |
+| uni8C6C.MN        | 豬         | Moved to Design Fix repository                            | uni8C6C.CN                              |
+| uni8D16.MN        | 贖         | Moved to Design Fix repository                            | uni8D16.CN                              |
+| uni8D6D.MN        | 赭         | Moved to Design Fix repository                            | uni8D6D.CN                              |
+| uni8D96           | 趖         | Moved to Design Fix repository                            | uni8D96                                 |
+| uni8D9F.MN        | 趟         | Moved to Design Fix repository                            | uni8D9F.CN                              |
+| uni8DB4           | 趴         | Moved to Design Fix repository                            | uni8DB4.TW                              |
+| uni8DD8.MN        | 跘         | Moved to Design Fix repository                            | uni8DD8                                 |
+| uni8DE6           | 跦         | Moved to Design Fix repository                            | uni8DE6                                 |
+| uni8DE9           | 跩         | Moved to Design Fix repository                            | uni8DE9                                 |
+| uni8DEB.MN3       | 跫         | Moved to Design Fix repository; glyph also modified there | uni8DEB.TW                              |
+| uni8E0E           | 踎         | Moved to Design Fix repository                            | uni8E0E                                 |
+| uni8E29.MN        | 踩         | Moved to Design Fix repository                            | uni8E29                                 |
+| uni8E2D.MN        | 踭         | Moved to Design Fix repository                            | uni8E2D.HK                              |
+| uni8E5A           | 蹚         | Moved to Design Fix repository                            | uni8E5A                                 |
+| uni8E66.MN        | 蹦         | Moved to Design Fix repository                            | uni8E66                                 |
+| uni8E67           | 蹧         | Moved to Design Fix repository                            | uni8E67                                 |
+| uni8E87.MN        | 躇         | Moved to Design Fix repository                            | uni8E87.CN                              |
+| uni8E87.MN3       | 躇         | Moved to Design Fix repository                            | uni8E87.TW                              |
+| uni8E91           | 躑         | Moved to Design Fix repository                            | uni8E91                                 |
+| uni8EDA           | 軚         | Moved to Design Fix repository                            | uni8EDA                                 |
+| uni8F0B           | 輋         | Moved to Design Fix repository                            | uni8F0B                                 |
+| uni911F           | 鄟         | Moved to Design Fix repository                            | uni911F                                 |
+| uni9150           | 酐         | Moved to Design Fix repository                            | uni9150                                 |
+| uni915E           | 酞         | Moved to Design Fix repository                            | uni915E                                 |
+| uni916E           | 酮         | Moved to Design Fix repository                            | uni916E                                 |
+| uni916F           | 酯         | Moved to Design Fix repository                            | uni916F                                 |
+| uni95AA           | 閪         | Moved to Design Fix repository                            | uni95AA                                 |
+| uni95D0.MN        | 闐         | Moved to Design Fix repository                            | uni95D0.HK                              |
+| uni96B1.MN        | 隱         | Moved to Design Fix repository                            | uni96B1.TW                              |
+| uni9704.MN        | 霄         | Moved to Design Fix repository                            | uni9704.CN                              |
+| uni975A.MN        | 靚         | Moved to Design Fix repository                            | uni975A.CN                              |
+| uni985B           | 顛         | Moved to Design Fix repository                            | uni985B.HK                              |
+| uni9A5F.MN        | 驟         | Moved to Design Fix repository                            | uni9A5F.TW                              |
+| uni9AAB.inherited | 骫         | Moved to Design Fix repository                            | uni9AAB.HK                              |
+| uni9AB3           | 骳         | Moved to Design Fix repository                            | uni9AB3.HK                              |
+| uni9B5F           | 魟         | Moved to Design Fix repository                            | uni9B5F                                 |
+| uni9B60           | 魠         | Moved to Design Fix repository                            | uni9B60                                 |
+| uni9B69           | 魩         | Moved to Design Fix repository                            | uni9B69                                 |
+| uni9B7D           | 魽         | Moved to Design Fix repository                            | uni9B7D                                 |
+| uni9B95           | 鮕         | Moved to Design Fix repository                            | uni9B95                                 |
+| uni9B98           | 鮘         | Moved to Design Fix repository                            | uni9B98                                 |
+| uni9BD3           | 鯓         | Moved to Design Fix repository                            | uni9BD3.TW                              |
+| uni9D4B           | 鵋         | Moved to Design Fix repository                            | uni9D4B                                 |
+| uni9DD2           | 鷒         | Moved to Design Fix repository                            | uni9DD2                                 |
+| uni9EF7.MN        | 黷         | Moved to Design Fix repository                            | uni9EF7.CN                              |
+| u20779            | 𠝹        | Moved to Design Fix repository                            | u20779                                  |
+| u20EAC            | 𠺬        | Moved to Design Fix repository                            | u20EAC                                  |
+| u2107B.MN         | 𡁻        | Moved to Design Fix repository                            | u2107B                                  |
+| u210C1.MN         | 𡃁        | Moved to Design Fix repository                            | u210C1                                  |
+| u23CB7.inherited2 | 𣲷        | Moved to Design Fix repository                            | u23CB7                                  |
+| u25562            | 𥕢        | Moved to Design Fix repository                            | u25562                                  |
+| u26C21.MN1        | 𦰡        | Moved to Design Fix repository                            | u26C21                                  |
+| u26C21.MN3        | 𦰡        | Moved to Design Fix repository                            | u26C21.HK                               |
+| u2F8B2            | 成        | Moved to Design Fix repository                            | u2F8B2                                  |
+
 ## 2026-09-27 *(v0.009)*
 
 *This minor update has glyph adjustments for some existing characters, a few miscellaneous additions, and also includes complete support for Big5 and HKSCS for characters with the 骨 radical, some of them redesigned to JP aesthetics, for no reason at all.*

@@ -66,10 +66,4 @@ cid10219
       <point x="288" y="704" type="line"/>
     </contour>
   </outline>
-  <lib>
-    <dict>
-      <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-03-02 08:42:13 +0000</string>
-    </dict>
-  </lib>
 </glyph>

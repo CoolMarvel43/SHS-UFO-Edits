@@ -133,16 +133,16 @@ cid35011
       <point x="51" y="699" type="line"/>
     </contour>
     <contour>
-      <point x="377" y="666" type="line"/>
-      <point x="377" y="855" type="line"/>
-      <point x="236" y="855" type="line"/>
-      <point x="236" y="666" type="line"/>
+      <point x="367" y="666" type="line"/>
+      <point x="367" y="855" type="line"/>
+      <point x="226" y="855" type="line"/>
+      <point x="226" y="666" type="line"/>
     </contour>
     <contour>
-      <point x="762" y="666" type="line"/>
-      <point x="762" y="855" type="line"/>
-      <point x="619" y="855" type="line"/>
-      <point x="619" y="666" type="line"/>
+      <point x="772" y="666" type="line"/>
+      <point x="772" y="855" type="line"/>
+      <point x="629" y="855" type="line"/>
+      <point x="629" y="666" type="line"/>
     </contour>
     <contour>
       <point x="952" y="699" type="line"/>
