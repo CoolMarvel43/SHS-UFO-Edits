@@ -426,7 +426,7 @@
 | uni7FE5.MN2       | 翥         | Moved to Design Fix repository                            | uni7FE5.TW                              |
 | uni7FEC.MN2       | 翬         | Moved to Design Fix repository                            | uni7FEC.TW                              |
 | uni7FF1.MN2       | 翱         | Moved to Design Fix repository                            | uni7FF1                                 |
-| uni7FF9.MN2       | 翹         | Moved to Design Fix repository                            | uni7FF9                                 |
+| uni7FF9.MN2       | 翹         | Moved to Design Fix repository                            | uni7FF9.CN                              |
 | uni808F           | 肏         | Moved to Design Fix repository                            | uni808F                                 |
 | uni80BD           | 肽         | Moved to Design Fix repository                            | uni80BD                                 |
 | uni80DC           | 胜         | Moved to Design Fix repository                            | uni80DC                                 |

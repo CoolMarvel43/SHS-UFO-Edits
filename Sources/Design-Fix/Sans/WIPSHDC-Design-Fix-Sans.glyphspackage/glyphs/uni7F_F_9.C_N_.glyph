@@ -1,5 +1,5 @@
 {
-glyphname = uni7FF9;
+glyphname = uni7FF9.CN;
 layers = (
 {
 layerId = m01;
@@ -525,5 +525,4 @@ width = 1000;
 }
 );
 note = cid32255;
-unicode = 32761;
 }

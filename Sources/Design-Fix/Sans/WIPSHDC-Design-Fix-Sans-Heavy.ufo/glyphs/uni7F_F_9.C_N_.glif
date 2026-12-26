@@ -1,7 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<glyph name="uni7FF9" format="2">
+<glyph name="uni7FF9.CN" format="2">
   <advance width="1000" height="1000"/>
-  <unicode hex="7FF9"/>
   <note>
 cid32255
 </note>
@@ -204,7 +203,7 @@ cid32255
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-12-25 05:32:06 +0000</string>
+      <string>2026-12-26 19:07:55 +0000</string>
     </dict>
   </lib>
 </glyph>

@@ -207,7 +207,7 @@
 | uni7FE5.MN2       | uni7FE5.TW     | 翥         |
 | uni7FEC.MN2       | uni7FEC.TW     | 翬         |
 | uni7FF1.MN2       | uni7FF1        | 翱         |
-| uni7FF9.MN2       | uni7FF9        | 翹         |
+| uni7FF9.MN2       | uni7FF9.CN     | 翹         |
 | uni808F           | uni808F        | 肏         |
 | uni80BD           | uni80BD        | 肽         |
 | uni80DC           | uni80DC        | 胜         |
