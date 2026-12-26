@@ -7,7 +7,32 @@
 
 | Glyph Name    | Character |
 | ------------- | --------- |
+| uni3D88       | 㶈         |
+| uni4B72       | 䭲         |
+| uni4E3A       | 为         |
+| uni4EC9       | 仉         |
+| uni4F67       | 佧         |
+| uni4F74       | 佴         |
+| uni5498       | 咘         |
+| uni5D75       | 嵵         |
+| uni657B       | 敻         |
+| uni6940       | 楀         |
+| uni6A18       | 樘         |
+| uni6A5E       | 橞         |
+| uni6D7F       | 浿         |
+| uni73B6       | 玶         |
+| uni7448       | 瑈         |
+| uni7858       | 硘         |
+| uni837A.TW    | 荺         |
+| uni8432       | 萲         |
+| uni8432.TW    | 萲         |
+| uni848D       | 蒍         |
+| uni848D.TW    | 蒍         |
+| uni849D       | 蒝         |
+| uni849D.TW    | 蒝         |
 | uni98E2.E0101 | 飢         |
+| uni99A1       | 馡         |
+| uni9AA8.CN    | 骨         |
 | uni9E9B       | 麛         |
 | u20DE1        | 𠷡        |
 
@@ -21,7 +46,7 @@
 | uni3A52           | uni3A52        | 㩒         |
 | uni3B7B.MN        | uni3B7B        | 㭻         |
 | uni3E74           | uni3E74        | 㹴         |
-| uni4E3D           | uni4E3D.HK     | 丽         |
+| uni4E3D           | uni4E3D.TW     | 丽         |
 | uni4E93           | uni4E93        | 亓         |
 | uni4F28.inherited | uni4F28.HK     | 伨         |
 | uni4FAF           | uni4FAF.CN     | 侯         |
@@ -292,18 +317,18 @@
 
 #### From New Simplified
 
-| Glyph name | Character |
-| ---------- | --------- |
-| uni4E3D    | 丽         |
-| uni4E49    | 义         |
-| uni4E60    | 习         |
-| uni529E    | 办         |
-| uni6811    | 树         |
-| uni7535    | 电         |
-| uni95E8    | 门         |
-| uni95EE    | 问         |
-| uni95F4    | 间         |
-| uni98CE    | 风         |
+| Old glyph name | New glyph name | Character |
+| -------------- | -------------- | --------- |
+| uni4E3D        | uni4E3D        | 丽         |
+| uni4E49        | uni4E49        | 义         |
+| uni4E60        | uni4E60        | 习         |
+| uni529E        | uni529E        | 办         |
+| uni6811        | uni6811        | 树         |
+| uni7535        | uni7535        | 电         |
+| uni95E8        | uni95E8.CN     | 门         |
+| uni95EE        | uni95EE        | 问         |
+| uni95F4        | uni95F4        | 间         |
+| uni98CE        | uni98CE        | 风         |
 
 ## 2026-04-02 *(v0.003)*
 *Some new additions, mostly the 吳 and 造 component.*

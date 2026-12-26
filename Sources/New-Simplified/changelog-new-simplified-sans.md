@@ -2,7 +2,7 @@
 
 ## 2026-12-27 *(v0.003)*
 
-*This long overdue update includes some random miscellaneous additions and modifications. However, a handful of glyphs have been moved to Design Fix repository because it has been determined that the redesign can work for the mainline Source Han Sans font. The glyph names have not been changed during the moving.*
+*This long overdue update includes some random miscellaneous additions and modifications. However, a handful of glyphs have been moved to Design Fix repository because it has been determined that the redesign can work for the mainline Source Han Sans font. The glyph names, except for uni95E8 (门), have not been changed during the moving.*
 
 ### Glyphs added
 
@@ -44,7 +44,7 @@
 | uni529E    | 办         | Moved to Design Fix repository                            |
 | uni6811    | 树         | Moved to Design Fix repository                            |
 | uni7535    | 电         | Moved to Design Fix repository                            |
-| uni95E8    | 门         | Moved to Design Fix repository                            |
+| uni95E8    | 门         | Moved to Design Fix repository, renamed to uni95E8.CN     |
 | uni95EE    | 问         | Moved to Design Fix repository                            |
 | uni95F4    | 间         | Moved to Design Fix repository                            |
 | uni98CE    | 风         | Moved to Design Fix repository                            |

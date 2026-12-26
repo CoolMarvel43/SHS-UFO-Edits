@@ -240,7 +240,7 @@
 | uni3A52           | 㩒         | Moved to Design Fix repository                            | uni3A52                                 |
 | uni3B7B.MN        | 㭻         | Moved to Design Fix repository                            | uni3B7B                                 |
 | uni3E74           | 㹴         | Moved to Design Fix repository                            | uni3E74                                 |
-| uni4E3D           | 丽         | Moved to Design Fix repository; glyph also modified there | uni4E3D.HK                              |
+| uni4E3D           | 丽         | Moved to Design Fix repository; glyph also modified there | uni4E3D.TW                              |
 | uni4E93           | 亓         | Moved to Design Fix repository                            | uni4E93                                 |
 | uni4F28.inherited | 伨         | Moved to Design Fix repository                            | uni4F28.HK                              |
 | uni4FAF           | 侯         | Moved to Design Fix repository                            | uni4FAF.CN                              |
