@@ -1,7 +1,7 @@
 # Changelog for Design Fix Sans
 
 ## 2026-12-27 *(v0.004)*
-*This is a reorganisation update. Hundreds of glyphs from All Traditional and New Simplified are moved here, although there are three new additions. The choice to move them here was not taken lightly because some glyphs moved here could actually work for the mainline Source Han Sans fonts, even though there are differing design decisions between the All Traditional subfolder and Adobe's.*
+*This is a reorganisation update. Hundreds of glyphs from All Traditional and New Simplified are moved here, although there are some new additions, a lot of which were originally meant for those two repositories. The choice to move them here was not taken lightly because some glyphs moved here could actually work for the mainline Source Han Sans fonts, even though there are differing design decisions between the All Traditional subfolder and Adobe's.*
 
 ### Glyphs added
 
