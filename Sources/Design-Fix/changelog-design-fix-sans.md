@@ -313,7 +313,7 @@
 | u25562            | u25562         | 𥕢        |
 | u26C21.MN1        | u26C21         | 𦰡        |
 | u26C21.MN3        | u26C21.HK      | 𦰡        |
-| u2F8B2            | u2F8B2         | 成        |
+| u2F8B2            | u2F8B2         | 成        |
 
 #### From New Simplified
 
