@@ -2,7 +2,7 @@
 
 ## 2026-12-31 *(v0.004a)*
 
-*Minor QOL update: Modified one existing glyph and added two new glyphs. Due to the nature of the update, there is no change to the version number.*
+*Minor QOL update: Modified two existing glyphs and added two new glyphs. Due to the nature of the update, there is no change to the version number.*
 
 ### Glyphs added
 
@@ -15,6 +15,7 @@
 
 | Glyph name        | Character | Notes                                                                                                                   |
 | ----------------- | --------- | ----------------------------------------------------------------------------------------------------------------------- |
+| uni7117    | 焗 | Improved proportions, especially on Heavy weight to match the original CN glyph while keeping the overall JP-style design of the glyph. |
 | uni7471.HK | 瑱 | Adjusted stem width of one of the vertical strokes of the right 真 component in ExtraLight to make it 30 units instead of 32 (which Adobe-designed JP glyphs do not have). |
 
 ## 2026-12-27 *(v0.004)*

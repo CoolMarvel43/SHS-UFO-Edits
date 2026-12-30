@@ -165,10 +165,4 @@ cid38303
       <point x="136" y="481" type="line"/>
     </contour>
   </outline>
-  <lib>
-    <dict>
-      <key>com.schriftgestaltung.Glyphs.lastChange</key>
-      <string>2026-12-30 18:46:00 +0000</string>
-    </dict>
-  </lib>
 </glyph>
