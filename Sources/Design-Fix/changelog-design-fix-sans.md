@@ -1,5 +1,22 @@
 # Changelog for Design Fix Sans
 
+## 2026-12-31 *(v0.004a)*
+
+*Minor QOL update: Modified one existing glyph and added two new glyphs. Due to the nature of the update, there is no change to the version number.*
+
+### Glyphs added
+
+| Glyph Name    | Character |
+| ------------- | --------- |
+| uni7A19.HK    | 稙         |
+| uni8B66       | 警         |
+
+### Glyphs modified
+
+| Glyph name        | Character | Notes                                                                                                                   |
+| ----------------- | --------- | ----------------------------------------------------------------------------------------------------------------------- |
+| uni7471.HK | 瑱 | Adjusted stem width of one of the vertical strokes of the right 真 component in ExtraLight to make it 30 units instead of 32 (which Adobe-designed JP glyphs do not have). |
+
 ## 2026-12-27 *(v0.004)*
 *This is a reorganisation update. Hundreds of glyphs from All Traditional and New Simplified are moved here, although there are some new additions, a lot of which were originally meant for those two repositories. The choice to move them here was not taken lightly because some glyphs moved here could actually work for the mainline Source Han Sans fonts, even though there are differing design decisions between the All Traditional subfolder and Adobe's.*
 

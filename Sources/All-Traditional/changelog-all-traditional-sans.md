@@ -1,5 +1,16 @@
 # Changelog for All Traditional Sans
 
+## 2026-12-31 *(v0.010a)*
+
+*Very minor update to uni7E1D\.MN 縝 to fix ExtraLight stem width consistency as a result of using CN/HK-based shapes which might not have the same glyph quality as Adobe-designed JP glyphs. Due to the nature of the update, there is no change to the version number.*
+
+### Glyphs modified
+
+| Glyph name        | Character | Notes                                                                                                                   |
+| ----------------- | --------- | ----------------------------------------------------------------------------------------------------------------------- |
+| uni7E1D\.MN | 縝 | Adjusted stem width of one of the vertical strokes of the right 真 component in ExtraLight to make it 30 units instead of 32 (which Adobe-designed JP glyphs do not have). |
+
+
 ## 2026-12-27 *(v0.010)*
 
 *This update adds characters in the jf7000 Naming character set which do not have a JP glyph, in both Classic and Modern forms. It also includes full Big5/HKSCS support for characters with the 食 radical, and initial Big5 L2/HKSCS support for the 糹 radical. Plus some miscellaneous additions and refinements.*

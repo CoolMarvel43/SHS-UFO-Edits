@@ -58,8 +58,8 @@ cid26685
       <point x="471" y="124" type="line"/>
       <point x="501" y="124" type="line"/>
       <point x="501" y="583" type="line"/>
-      <point x="834" y="583" type="line"/>
-      <point x="834" y="124" type="line"/>
+      <point x="836" y="583" type="line"/>
+      <point x="836" y="124" type="line"/>
     </contour>
     <contour>
       <point x="928" y="706" type="line"/>
@@ -102,4 +102,10 @@ cid26685
       <point x="531" y="9"/>
     </contour>
   </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2026-12-30 18:46:30 +0000</string>
+    </dict>
+  </lib>
 </glyph>
